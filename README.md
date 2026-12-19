@@ -1,4 +1,7 @@
 # aws-federated-python-awscli-skeleton
+
+[![Support this project on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/silentimperium)
+
 |name:| aws-federated-python-awscli-skeleton|
 |------|--------------|
 |ver:| 1.00|
